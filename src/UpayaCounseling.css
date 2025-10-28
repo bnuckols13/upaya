@@ -1,0 +1,172 @@
+/* UPAYA COUNSELING WEBSITE STYLES */
+:root {
+  --main-green: #7db89c;
+  --light-green: #e8f5e9;
+  --medium-green: #c8e6c9;
+  --dark-green: #2e7d32;
+  --blue-definition: #e3f2fd;
+  --blue-border: #2196f3;
+  --yellow-example: #fff9c4;
+  --yellow-border: #fbc02d;
+  --purple-insight: #f3e5f5;
+  --purple-border: #9c27b0;
+  --orange-practice: #e1f5fe;
+  --orange-border: #0288d1;
+  --text-dark: #2c3e50;
+  --text-light: #5a6c7d;
+}
+
+* { box-sizing: border-box; }
+html { scroll-behavior: smooth; }
+
+body {
+  font-family: 'Inter', sans-serif;
+  line-height: 1.7;
+  color: var(--text-dark);
+  background: linear-gradient(180deg, #e8f5e9 0%, #ffffff 20%);
+  margin: 0;
+  padding: 0;
+}
+
+.upaya-app {
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 40px 20px;
+}
+
+/* Typography */
+h1 { font-size: 3.5em; color: var(--dark-green); font-weight: 800; margin: 0; }
+h2 { font-size: 2em; color: var(--dark-green); margin: 0 0 15px 0; }
+h3 { font-size: 1.5em; color: #388e3c; margin: 0; }
+
+/* Box Styles */
+.main-point-box {
+  background: linear-gradient(135deg, #c8e6c9 0%, #a5d6a7 100%);
+  border-radius: 15px;
+  padding: 30px;
+  margin: 30px 0;
+  box-shadow: 0 4px 15px rgba(125, 184, 156, 0.3);
+}
+
+.sub-section-box {
+  background: var(--light-green);
+  border-radius: 10px;
+  padding: 20px;
+  margin: 20px 0;
+  box-shadow: 0 2px 8px rgba(125, 184, 156, 0.2);
+}
+
+.definition-box {
+  background: var(--blue-definition);
+  border-left: 5px solid var(--blue-border);
+  padding: 20px;
+  margin: 20px 0;
+  border-radius: 8px;
+}
+
+.example-box {
+  background: var(--yellow-example);
+  border-left: 5px solid var(--yellow-border);
+  padding: 20px;
+  margin: 20px 0;
+  border-radius: 8px;
+}
+
+.key-insight-box {
+  background: var(--purple-insight);
+  border-left: 5px solid var(--purple-border);
+  padding: 20px;
+  margin: 20px 0;
+  border-radius: 8px;
+  font-style: italic;
+}
+
+.practice-instruction {
+  background: linear-gradient(135deg, var(--orange-practice) 0%, #b3e5fc 100%);
+  border-left: 5px solid var(--orange-border);
+  padding: 25px;
+  margin: 20px 0;
+  border-radius: 8px;
+}
+
+/* Hero Section */
+.hero-section {
+  text-align: center;
+  padding: 80px 20px;
+  background: linear-gradient(135deg, #e8f5e9 0%, #ffffff 100%);
+  border-radius: 20px;
+  margin-bottom: 60px;
+}
+
+.hero-section .subtitle {
+  font-size: 1.3em;
+  color: var(--text-light);
+  font-weight: 400;
+  font-style: italic;
+  margin-bottom: 40px;
+}
+
+.key-question-box {
+  background: linear-gradient(135deg, #f3e5f5 0%, #e1bee7 100%);
+  border: 3px solid var(--purple-border);
+  border-radius: 15px;
+  padding: 30px;
+  margin: 40px auto;
+  max-width: 800px;
+  font-size: 1.4em;
+  font-weight: 500;
+  line-height: 1.6;
+  color: #4a148c;
+}
+
+.entry-paths {
+  display: flex;
+  gap: 20px;
+  justify-content: center;
+  margin-top: 40px;
+  flex-wrap: wrap;
+}
+
+.entry-paths button {
+  background: linear-gradient(135deg, #7db89c 0%, #66a87f 100%);
+  color: white;
+  border: none;
+  border-radius: 10px;
+  padding: 20px 40px;
+  font-size: 1.1em;
+  font-weight: 600;
+  cursor: pointer;
+  transition: all 0.3s ease;
+  box-shadow: 0 4px 15px rgba(125, 184, 156, 0.3);
+}
+
+.entry-paths button:hover {
+  transform: translateY(-3px);
+  box-shadow: 0 6px 20px rgba(125, 184, 156, 0.4);
+}
+
+.entry-paths button .icon {
+  display: block;
+  font-size: 1.5em;
+  margin-bottom: 10px;
+}
+
+.entry-paths button small {
+  display: block;
+  font-size: 0.8em;
+  font-weight: 400;
+  opacity: 0.9;
+  margin-top: 5px;
+}
+
+/* Responsive */
+@media (max-width: 768px) {
+  .hero-section h1 { font-size: 2.5em; }
+  .key-question-box { font-size: 1.2em; padding: 20px; }
+  .entry-paths { flex-direction: column; }
+  .entry-paths button { width: 100%; }
+  .upaya-app { padding: 20px 15px; }
+  .main-point-box, .sub-section-box, .definition-box, .example-box, .key-insight-box, .practice-instruction {
+    padding: 15px;
+  }
+}
